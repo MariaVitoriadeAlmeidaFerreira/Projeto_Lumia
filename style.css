@@ -40,3 +40,54 @@ body {
 .menu a:hover {
     color: #A66BE8;
 }
+
+
+.sobre {
+    padding: 80px 10%;
+}
+
+.sobre-introducao {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.sobre-introducao h1 {
+    font-size: 38px;
+    color: #16013d;
+    margin-bottom: 20px;
+}
+
+.sobre-introducao p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #625d6d;
+}
+
+.sobre-conteudo {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.sobre-card {
+    background-color: #f5f1fc;
+    padding: 30px;
+    border-radius: 18px;
+    width: 280px;
+    text-align: center;
+    border-bottom: 5px solid #8b65d1;
+}
+
+.sobre-card h2 {
+    color: #6038a8;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.sobre-card p {
+    color: #625d6d;
+    line-height: 1.5;
+}
+
