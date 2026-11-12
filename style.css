@@ -115,17 +115,10 @@ body {
 }
 
 
-.sobre-card1 p{
+.sobre-card1 p,
+.sobre-card2 p,
+.sobre-card3 p {
     color: #625d6d;
     line-height: 1.5;
 }
 
-.sobre-card2 p {
-    color: #625d6d;
-    line-height: 1.5;
-}
-
-.sobre-card3 p{
-    color: #625d6d;
-    line-height: 1.5;
-}
