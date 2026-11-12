@@ -47,30 +47,6 @@ body {
     color: #A66BE8;
 }
 
-.acoes {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-shrink: 0;
-}
-
-.entrar,
-.registrar {
-    text-decoration: none;
-    font-size: 11px;
-    padding: 8px 13px;
-    border-radius: 20px;
-}
-
-.entrar {
-    background-color: #a66be8;
-    color: white;
-}
-
-.registrar {
-    color: #858b98;
-    border: 1px solid #d9d9d9;
-}
 
 
 .sobre {
