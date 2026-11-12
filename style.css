@@ -16,10 +16,13 @@ body {
 
     display: flex;
     align-items: center;
+    justify-content: center;
     justify-content: space-between;
 
-    padding: 0 40px;
+    padding:10px  40px;
     background-color: white;
+
+    border-bottom: 1px solid #e5e5e5;
 }
 
 
@@ -71,23 +74,53 @@ body {
     flex-wrap: wrap;
 }
 
-.sobre-card {
+.sobre-card1 {
     background-color: #f5f1fc;
     padding: 30px;
     border-radius: 18px;
     width: 280px;
     text-align: center;
-    border-bottom: 5px solid #8b65d1;
+    border-bottom: 5px solid #a56fdf
 }
 
-.sobre-card h2 {
+.sobre-card2{
+    background-color: #f5f1fc;
+    padding: 30px;
+    border-radius: 18px;
+    width: 280px;
+    text-align: center;
+    border-bottom: 5px solid #fbbf29;
+}
+
+.sobre-card3{
+    background-color: #f5f1fc;
+    padding: 30px;
+    border-radius: 18px;
+    width: 280px;
+    text-align: center;
+    border-bottom: 5px solid #1fbad6;
+}
+
+.sobre-card1 h2,
+.sobre-card2 h2,
+.sobre-card3 h2 {
     color: #6038a8;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
     font-size: 22px;
 }
 
-.sobre-card p {
+
+.sobre-card1 p{
     color: #625d6d;
     line-height: 1.5;
 }
 
+.sobre-card2 p {
+    color: #625d6d;
+    line-height: 1.5;
+}
+
+.sobre-card3 p{
+    color: #625d6d;
+    line-height: 1.5;
+}
