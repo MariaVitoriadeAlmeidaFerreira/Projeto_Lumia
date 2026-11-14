@@ -176,3 +176,417 @@ body {
     margin: 0 20px 25px;
 }
 
+
+/* ========================================
+   INÍCIO - PÁGINA PRINCIPAL LUMIA
+======================================== */
+
+.inicio {
+    padding: 110px 3% 45px;
+
+    background:
+        radial-gradient(
+            ellipse at 95% 10%,
+            rgba(190, 164, 255, 0.38),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 5% 65%,
+            rgba(120, 230, 240, 0.28),
+            transparent 30%
+        ),
+        linear-gradient(110deg, #f9f8ff, #ffffff);
+
+    min-height: 750px;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+.inicio-container {
+    max-width: 1400px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+    gap: 5%;
+}
+
+
+/* TEXTO */
+
+.inicio-texto {
+    max-width: 680px;
+}
+
+.inicio-subtitulo {
+    color: #7543e8;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    margin-bottom: 18px;
+}
+
+.inicio-texto h1 {
+    color: #17152f;
+
+    font-size: clamp(45px, 5vw, 72px);
+
+    line-height: 1.05;
+    letter-spacing: -3px;
+
+    font-weight: 800;
+
+    margin-bottom: 28px;
+}
+
+.inicio-texto h1 span {
+    background: linear-gradient(
+        100deg,
+        #a34de9,
+        #15bad0
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.inicio-descricao {
+    color: #526071;
+
+    font-size: 19px;
+    line-height: 1.8;
+
+    margin-bottom: 38px;
+}
+
+
+/* BOTÕES */
+
+.inicio-botoes {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 20px;
+}
+
+.botao-voluntario {
+    background: linear-gradient(
+        110deg,
+        #793de8,
+        #0bbbd0
+    );
+
+    color: white;
+
+    padding: 19px 35px;
+
+    border-radius: 50px;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    box-shadow: 0 5px 15px rgba(100, 68, 220, 0.2);
+
+    transition: 0.3s;
+}
+
+.botao-voluntario:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(100, 68, 220, 0.25);
+}
+
+.botao-projetos {
+    border: 2px solid #e0e5ed;
+
+    color: #30384a;
+
+    padding: 17px 35px;
+
+    border-radius: 50px;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.botao-projetos:hover {
+    border-color: #7543e8;
+    color: #7543e8;
+}
+
+.inicio-observacao {
+    color: #7a8798;
+
+    font-size: 14px;
+
+    margin-top: 20px;
+}
+
+
+/* CARTÃO DO LUMIA */
+
+.inicio-card {
+    min-height: 490px;
+
+    border: 1px solid #e0e3ec;
+    border-radius: 42px;
+
+    background:
+        radial-gradient(
+            circle at 90% 15%,
+            rgba(190, 164, 255, 0.25),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 10% 95%,
+            rgba(120, 230, 240, 0.22),
+            transparent 35%
+        ),
+        white;
+
+    box-shadow: 0 18px 55px rgba(56, 42, 112, 0.07);
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 40px;
+}
+
+
+/* SÍMBOLO DECORATIVO */
+
+.inicio-simbolo {
+    width: 180px;
+    height: 180px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    margin-bottom: 15px;
+}
+
+.inicio-simbolo::before {
+    content: "";
+
+    position: absolute;
+
+    width: 145px;
+    height: 145px;
+
+    border: 12px solid transparent;
+
+    border-top-color: #a68af7;
+    border-right-color: #20c6d8;
+    border-bottom-color: #ffc629;
+
+    border-radius: 50%;
+
+    transform: rotate(-25deg);
+}
+
+.inicio-simbolo span {
+    font-size: 105px;
+    color: #753ce8;
+
+    text-shadow: 0 8px 15px rgba(50, 40, 100, 0.12);
+}
+
+
+/* NOME E DESCRIÇÃO DO CARTÃO */
+
+.inicio-card h2 {
+    font-size: 36px;
+
+    color: #17152f;
+
+    letter-spacing: -1px;
+}
+
+.inicio-linha {
+    width: 220px;
+    height: 3px;
+
+    border-radius: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #a68af7,
+        #20c6d8
+    );
+
+    margin: 5px 0 12px;
+}
+
+.inicio-card p {
+    color: #68788b;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    max-width: 350px;
+}
+
+
+/* CARTÕES INFERIORES */
+
+.inicio-cards {
+    max-width: 1400px;
+
+    margin: 90px auto 0;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.inicio-card-info {
+    min-height: 125px;
+
+    padding: 22px 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: white;
+
+    border: 1px solid #e0e5ed;
+    border-radius: 20px;
+
+    transition: 0.3s;
+}
+
+.inicio-card-info:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 30px rgba(56, 42, 112, 0.1);
+}
+
+.inicio-icone {
+    color: #7543e8;
+
+    font-size: 26px;
+
+    margin-bottom: 5px;
+}
+
+.inicio-card-info h3 {
+    color: #25233b;
+    font-size: 17px;
+}
+
+.inicio-card-info p {
+    color: #7a8798;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+}
+
+
+/* PRIMEIRO CARTÃO EM DESTAQUE */
+
+.card-destaque {
+    background: linear-gradient(
+        110deg,
+        #793de8,
+        #328bdc
+    );
+
+    border: none;
+}
+
+.card-destaque .inicio-icone,
+.card-destaque h3,
+.card-destaque p {
+    color: white;
+}
+
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 900px) {
+
+    .inicio {
+        padding-top: 75px;
+    }
+
+    .inicio-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .inicio-texto {
+        max-width: 100%;
+    }
+
+    .inicio-card {
+        min-height: 400px;
+    }
+
+    .inicio-cards {
+        margin-top: 55px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .inicio {
+        padding: 55px 5% 35px;
+    }
+
+    .inicio-texto h1 {
+        font-size: 44px;
+        letter-spacing: -2px;
+    }
+
+    .inicio-descricao {
+        font-size: 16px;
+    }
+
+    .inicio-botoes {
+        gap: 12px;
+    }
+
+    .botao-voluntario,
+    .botao-projetos {
+        padding: 15px 22px;
+        font-size: 14px;
+    }
+
+    .inicio-card {
+        min-height: 330px;
+        padding: 25px;
+        border-radius: 28px;
+    }
+
+    .inicio-cards {
+        grid-template-columns: 1fr;
+        margin-top: 40px;
+    }
+
+}
