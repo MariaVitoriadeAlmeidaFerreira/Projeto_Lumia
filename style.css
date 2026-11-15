@@ -6,8 +6,21 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: white;
+    background-color: white;    
 }
+
+body,
+body h1,
+body h2,
+body h3,
+body p,
+body a,
+body span,
+body button {
+    font-family: Arial, sans-serif;
+}
+
+/*CABEÇALHO*/
 
 
 .cabecalho {
@@ -47,7 +60,7 @@ body {
     color: #A66BE8;
 }
 
-
+/*PAGINA INICIO*/
 
 .sobre {
     padding: 80px 10%;
