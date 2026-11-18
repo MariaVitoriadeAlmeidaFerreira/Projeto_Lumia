@@ -67,8 +67,8 @@ body button {
 
 .menu a.ativo {
     color: #A66BE8;
-    background-color: #f5f1fc;
-    border-radius: 5px;
+    background-color: #eaeaea;
+    border-radius: 12px;
 }
 
 
@@ -610,6 +610,71 @@ body button {
     color: white;
 }
 
+/*PERGUNTAS FREQUENTES*/
+.perguntas {
+    padding: 30px 5%;
+    background-color: #ffffff;
+}
+
+.perguntas h1 {
+    font-size: 30px;
+    color: #16013d;
+    margin-bottom: 25px;
+}
+
+.perguntas-lista {
+    width: 100%;
+    max-width: 470px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+/* CADA PERGUNTA */
+.pergunta {
+    background: linear-gradient(
+        110deg,
+        #793de8,
+        #328bdc
+    );
+    border: 1px solid #e0e5ed;
+    border-radius: 7px;
+    color: white;
+    overflow: hidden;
+}
+
+/* TEXTO DA PERGUNTA */
+.pergunta summary {
+    padding: 11px 9px;
+    font-size: 12px;
+    cursor: pointer;
+    list-style: none;
+}
+
+/* REMOVER MARCADOR PADRÃO */
+.pergunta summary::-webkit-details-marker {
+    display: none;
+}
+
+/* CRIAR SETINHA */
+.pergunta summary::before {
+    content: "▶";
+    font-size: 11px;
+    margin-right: 7px;
+}
+
+/* SETA QUANDO EXPANDIDO */
+.pergunta[open] summary::before {
+    content: "▼";
+}
+
+/* RESPOSTA */
+.pergunta p {
+    padding: 0 15px 12px 25px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #f0e9ff;
+}
 
 /* ========================================
    RESPONSIVIDADE
@@ -677,4 +742,9 @@ body button {
         margin-top: 40px;
     }
 
+}
+
+/*scroll do cabeçalho para antes do conteúdo */
+main section {
+    scroll-margin-top: 120px;
 }

@@ -1,3 +1,25 @@
+document.addEventListener("DOMContentLoaded", function() {
+
+    const secoes = document.querySelectorAll("main section");
+    const links = document.querySelectorAll(".menu a");
+
+    window.addEventListener("scroll", function() {
+
+        let secaoAtual = "";
+        secoes.forEach(function(secao) {
+            const topo = secao.offsetTop;
+            if (window.scrollY >= topo - 150) {
+                secaoAtual = secao.getAttribute("id");
+            }
+        });
+        links.forEach(function(link) {
+            link.classList.remove("ativo");
+            if (link.getAttribute("href") === "#" + secaoAtual) {
+                link.classList.add("ativo");
+            }
+        });
+    });
+});
 
 document.addEventListener("DOMContentLoaded", function() {
 
