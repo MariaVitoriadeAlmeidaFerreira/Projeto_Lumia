@@ -744,7 +744,133 @@ body button {
 
 }
 
-/*scroll do cabeçalho para antes do conteúdo */
+
+/* ========================================
+   PÁGINA CONTATO
+======================================== */
+
+/* Esconder os textos provisórios que já existiam */
+#contato > h1,
+#contato > p {
+    display: none;
+}
+
+#contato {
+    padding: 80px 6%;
+    min-height: 400px;
+    background-color: white;
+}
+
+.contato-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* INFORMAÇÕES DE CONTATO */
+
+.contato-informacoes {
+    width: 50%;
+}
+
+.contato-informacoes h2 {
+    font-size: 30px;
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+.contato-informacoes p {
+    font-size: 14px;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+.contato-linha {
+    width: 260px;
+    height: 2px;
+    margin-top: 18px;
+    background: linear-gradient(
+        90deg,
+        #a56fdf,
+        #20c6d8
+    );
+}
+
+/* FORMULÁRIO */
+
+.contato-formulario {
+    width: 50%;
+    padding: 18px;
+    border-radius: 13px;
+
+    background: linear-gradient(
+        120deg,
+        #ded6ff,
+        #91baff
+    );
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* TEXTOS DOS CAMPOS */
+
+.contato-formulario label {
+    font-size: 12px;
+    color: #222222;
+    margin-bottom: 5px;
+}
+
+/* CAMPOS DE PREENCHIMENTO */
+
+.contato-formulario input,
+.contato-formulario textarea {
+    width: 100%;
+    height: 30px;
+    padding: 5px 10px;
+    margin-bottom: 14px;
+
+    border: 1px solid #8863ff;
+    border-radius: 6px;
+
+    background-color: white;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+}
+
+/* BOTÃO */
+
+.contato-formulario button {
+    width: 45%;
+    padding: 7px;
+    margin-top: 10px;
+    margin-left: auto;
+
+    border: none;
+    border-radius: 25px;
+
+    background: linear-gradient(
+        100deg,
+        #a56fdf,
+        #20c6d8
+    );
+
+    color: white;
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.contato-formulario button:hover {
+    opacity: 0.85;
+}
+
+/*scroll do cabeçalho para antes do conteúdo (isso tem q ser a última parte do código)*/
 main section {
     scroll-margin-top: 120px;
 }
