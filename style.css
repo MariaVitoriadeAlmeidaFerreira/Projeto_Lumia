@@ -764,7 +764,7 @@ body button {
 .contato-container {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
     gap: 60px;
     max-width: 1400px;
     margin: auto;
@@ -798,6 +798,15 @@ body button {
         #a56fdf,
         #20c6d8
     );
+}
+
+/* CAMPO DE MENSAGEM */
+
+.contato-formulario textarea {
+    height: auto;
+    min-height: 42px;
+    resize: none;
+    overflow: hidden;
 }
 
 /* FORMULÁRIO */

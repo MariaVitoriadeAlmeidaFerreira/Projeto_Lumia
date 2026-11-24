@@ -48,3 +48,17 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
 });
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    const mensagem = document.getElementById("mensagem");
+
+    mensagem.addEventListener("input", function() {
+
+        mensagem.style.height = "auto";
+
+        mensagem.style.height = mensagem.scrollHeight + "px";
+
+    });
+
+});
