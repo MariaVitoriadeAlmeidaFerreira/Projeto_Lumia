@@ -880,6 +880,115 @@ body button {
     opacity: 0.85;
 }
 
+/* ========================================
+   RODAPÉ
+======================================== */
+
+.rodape {
+    width: 90%;
+    min-height: 150px;
+    margin: 0 auto;
+    padding: 20px 25px;
+
+    background: linear-gradient(
+        110deg,
+        #5900c9,
+        #a56fdf
+    );
+
+    color: white;
+}
+
+.rodape-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* LOGO E DESCRIÇÃO */
+
+.rodape-identidade {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    width: 50%;
+}
+
+.rodape-identidade img {
+    width: 70px;
+    height: 70px;
+}
+
+.rodape-identidade p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.4;
+    max-width: 380px;
+}
+
+/* COLUNAS DE LINKS */
+
+.rodape-links {
+    display: flex;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.rodape-coluna {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rodape-coluna h3 {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 3px;
+}
+
+.rodape-coluna a {
+    color: #eee5ff;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.rodape-coluna a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* BOTÃO VOLTAR AO INÍCIO */
+
+.rodape-voltar {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #ffd43b;
+    color: #7135c5;
+
+    border-radius: 50%;
+
+    font-size: 28px;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.rodape-voltar:hover {
+    background-color: #ffbd00;
+}
+
 /*scroll do cabeçalho para antes do conteúdo (isso tem q ser a última parte do código)*/
 main section {
     scroll-margin-top: 120px;
