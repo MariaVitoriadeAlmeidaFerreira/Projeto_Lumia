@@ -612,22 +612,25 @@ body button {
 
 /*PERGUNTAS FREQUENTES*/
 .perguntas {
-    padding: 30px 5%;
-    background-color: #ffffff;
+    width: 100%;
+    padding: 70px 6%;
+    box-sizing: border-box;
 }
 
 .perguntas h1 {
-    font-size: 30px;
+    max-width: 1400px;
+    margin: 0 auto 30px auto;
+    font-size: 42px;
     color: #16013d;
-    margin-bottom: 25px;
 }
 
 .perguntas-lista {
+    max-width: 1400px;
     width: 100%;
-    max-width: 470px;
+    margin: 0 auto;
     display: flex;
     flex-direction: column;
-    gap: 13px;
+    gap: 12px;
 }
 
 /* CADA PERGUNTA */
@@ -637,18 +640,21 @@ body button {
         #793de8,
         #328bdc
     );
+    width: 100%;
     border: 1px solid #e0e5ed;
-    border-radius: 7px;
+    border-radius: 12px;
     color: white;
     overflow: hidden;
 }
 
 /* TEXTO DA PERGUNTA */
 .pergunta summary {
-    padding: 11px 9px;
-    font-size: 12px;
+    display: flex;
+    align-items: center;
+    padding: 20px 24px;
+    font-size: 18px;
+    font-weight: bold;
     cursor: pointer;
-    list-style: none;
 }
 
 /* REMOVER MARCADOR PADRÃO */
@@ -670,8 +676,8 @@ body button {
 
 /* RESPOSTA */
 .pergunta p {
-    padding: 0 15px 12px 25px;
-    font-size: 12px;
+    padding: 15px 24px;
+    font-size: 16px;
     line-height: 1.5;
     color: #f0e9ff;
 }
