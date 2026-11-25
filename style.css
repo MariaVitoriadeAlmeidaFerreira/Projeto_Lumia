@@ -1023,17 +1023,23 @@ main section {
 
 /* LOGO NA PÁGINA INICIAL */
 
+.inicio-card {
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
+
 .inicio-simbolo {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 100%;
-    margin-bottom: 35px;
 }
 
 .inicio-simbolo img {
-    width: 350px;
-    height: 350px;
+    width: 500px;
+    height: 500px;
     object-fit: contain;
 }
 
