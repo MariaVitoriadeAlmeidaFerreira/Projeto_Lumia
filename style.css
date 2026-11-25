@@ -453,15 +453,14 @@ body button {
 
     text-align: center;
 
-    padding: 40px;
+    padding: 20px;
 }
 
 
 /* SÍMBOLO DECORATIVO */
 
 .inicio-simbolo {
-    width: 180px;
-    height: 180px;
+    width: 100%;
 
     display: flex;
     align-items: center;
@@ -472,7 +471,7 @@ body button {
     margin-bottom: 15px;
 }
 
-/*.inicio-simbolo::before {
+/*.inicio-simbolo: {
     content: "";
 
     position: absolute;
@@ -1037,7 +1036,7 @@ body button {
 
 .inicio-simbolo img {
     width: 100%;
-    max-width: 560px;
+    max-width: 2000px;
     height: auto;
     display: block;
 }
