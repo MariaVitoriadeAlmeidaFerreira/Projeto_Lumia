@@ -1046,3 +1046,247 @@ body button {
 main section {
     scroll-margin-top: 120px;
 }
+
+/* SEÇÃO ESTUDANTES E VOLUNTÁRIOS */
+
+.estudantes-opcoes {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+.estudantes-opcoes button {
+    padding: 12px 25px;
+    border: 1px solid #7543e8;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.estudantes-opcoes button:first-child {
+    background-color: #7543e8;
+    color: white;
+}
+
+.estudantes-opcoes button:last-child {
+    background-color: white;
+    color: #7543e8;
+}
+.estudantes-opcoes button:hover {
+    background-color: #6038a8;
+    color: white;
+}
+/* CARD ESTUDANTES E VOLUNTÁRIOS */
+
+.estudantes-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: #f4f0fc;
+    border-radius: 20px;
+}
+
+.estudantes-informacoes {
+    flex: 1;
+}
+
+.estudantes-formulario {
+    flex: 1;
+}
+
+/* TEXTOS DO CARD */
+
+.estudantes-informacoes h2,
+.estudantes-formulario h2 {
+    font-size: 26px;
+    color: #35205f;
+    margin-bottom: 45px;
+}
+
+.estudantes-informacoes p,
+.estudantes-formulario p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+}
+/* FORMULÁRIO ESTUDANTES E VOLUNTÁRIOS */
+
+.estudantes-formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.estudantes-formulario label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #35205f;
+}
+
+.estudantes-formulario input,
+.estudantes-formulario select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5c9e8;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.estudantes-formulario button {
+    padding: 13px;
+    border: none;
+    border-radius: 25px;
+    background-color: #7543e8;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.estudantes-formulario button:hover {
+    background-color: #6038a8;
+}
+
+/* RESPONSIVIDADE - ESTUDANTES E VOLUNTÁRIOS */
+
+@media (max-width: 768px) {
+
+    .estudantes-card {
+        flex-direction: column;
+        padding: 25px;
+        gap: 30px;
+    }
+
+    .estudantes-informacoes,
+    .estudantes-formulario {
+        width: 100%;
+    }
+
+    .estudantes-opcoes {
+        flex-wrap: wrap;
+    }
+
+}
+
+/* INTRODUÇÃO - ESTUDANTES E VOLUNTÁRIOS */
+
+.estudantes {
+    padding: 80px 8%;
+}
+
+.estudantes-introducao {
+    margin-bottom: 35px;
+}
+
+.estudantes-introducao h1 {
+    font-size: 36px;
+    color: #35205f;
+    margin-bottom: 18px;
+}
+
+.estudantes-introducao p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555;
+    max-width: 650px;
+}
+
+.estudantes-informacoes h3 {
+    font-size: 19px;
+    color: #35205f;
+    margin-bottom: 15px;
+}
+
+.estudantes-informacoes ul {
+    padding-left: 20px;
+}
+
+.estudantes-informacoes li {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 10px;
+}
+/* SEÇÃO EQUIPE */
+
+.equipe {
+    padding: 80px 8%;
+}
+
+.equipe-introducao {
+    margin-bottom: 40px;
+}
+
+.equipe-introducao h1 {
+    font-size: 36px;
+    color: #35205f;
+    margin-bottom: 18px;
+}
+
+.equipe-introducao p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* ORGANIZAÇÃO DOS CARDS */
+
+.equipe-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* CARD DOS PROFESSORES */
+
+.equipe-card {
+    background-color: #e2cbff;
+    width: 230px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.equipe-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.equipe-card h2 {
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 10px;
+}
+
+.equipe-card p {
+    font-size: 14px;
+    color: #000000;
+}
+/* RESPONSIVIDADE - EQUIPE */
+
+@media (max-width: 768px) {
+
+    .equipe-container {
+        gap: 20px;
+    }
+
+    .equipe-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .equipe-introducao h1 {
+        font-size: 50px;
+    }
+
+}

@@ -23,7 +23,7 @@
             <a href="#inicio">Início</a>
             <a href="#sobre">Sobre</a>
             <a href="#projetos">Projetos</a>
-            <a href="#participantes">Participantes</a>
+            <a href="#estudantes">Estudantes e Voluntários</a>
             <a href="#equipe">Equipe</a>
             <a href="#perguntas">Perguntas Frequentes</a>
             <a href="#contato">Contato</a>
@@ -50,8 +50,8 @@
                     </p>
 
                     <div class="inicio-botoes">
-                        <a href="#participantes" class="botao-voluntario">
-                            Seja voluntário <span>-></span>
+                        <a href="#estudantes" class="botao-voluntario">
+                             Seja voluntário <span>-></span>
                         </a>
 
                         <a href="#projetos" class="botao-projetos">
@@ -215,15 +215,119 @@
     </section>
             
 
-        <section id="participantes">
-            <h1>Participantes</h1>
-            <p>Conheça os participantes do LUMIA.</p>
+        <section id="estudantes" class="estudantes">
+
+    <div class="estudantes-introducao">
+
+        <h1>Estudantes e Voluntários</h1>
+
+        <p>
+            Participe dos nossos projetos e contribua com pesquisas
+            desenvolvidas pelo LUMIA.
+        </p>
+
+    </div>
+             <div class="estudantes-opcoes">
+
+    <button type="button" id="botao-estudante">Sou estudante</button>
+
+    <button type="button" id="botao-voluntario">Sou voluntário</button>
+
+</div>
+<div class="estudantes-card">
+
+    <div class="estudantes-informacoes">
+
+    <h2>Faça parte do LUMIA</h2>
+
+    <p>
+        Transforme seu interesse por tecnologia em experiências reais.
+        Participe de pesquisas, desenvolva ideias e colabore com projetos
+        que aproximam a inovação das pessoas.
+    </p>
+
+    <h3>O que você vai encontrar?</h3>
+
+    <ul>
+        <li>Participação em projetos de pesquisa e extensão.</li>
+        <li>Desenvolvimento de conhecimentos e novas habilidades.</li>
+        <li>Experiência colaborativa com outros estudantes e pesquisadores.</li>
+    </ul>
+
+</div>
+
+    <div class="estudantes-formulario">
+
+    <h2>Tenho interesse!</h2>
+
+    <p>Preencha seus dados para entrar em contato conosco.</p>
+
+    <form>
+
+        <label for="nome-estudante">Nome completo</label>
+        <input type="text" id="nome-estudante" name="nome" required>
+
+        <label for="email-estudante">E-mail</label>
+        <input type="email" id="email-estudante" name="email" required>
+
+        <label for="tipo-interesse">Tenho interesse em:</label>
+
+        <select id="tipo-interesse" name="interesse" required>
+            <option value="">Selecione uma opção</option>
+            <option value="estudante">Participar como estudante</option>
+            <option value="voluntario">Participar como voluntário</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+</div>
+
+</div>
         </section>
 
-        <section id="equipe">
-            <h1>Equipe</h1>
-            <p>Conheça nossa equipe.</p>
-        </section>
+        <section id="equipe" class="equipe">
+
+    <div class="equipe-introducao">
+        <h1>Nossa Equipe</h1>
+        <p>Conheça os professores que fazem parte do LUMIA.</p>
+    </div>
+
+    <div class="equipe-container">
+
+        <div class="equipe-card">
+
+    <img src="https://www.quixada.ufc.br/wp-content/uploads/2025/04/A32C182B-10EA-43D8-B0D8-641CD7AA13B9-e1744216837461.jpg"
+         alt="Foto do professor">
+
+    <h2>Marcos Devaner</h2>
+
+    <p>Professor</p>
+
+</div>
+
+        <div class="equipe-card">
+            <img src="https://i.pinimg.com/736x/ce/6e/39/ce6e3971b9748ae16551550eacfe0048.jpg" alt="Foto do professor">
+            <h2>Ana Sonia</h2>
+            <p>Professora</p>
+        </div>
+
+        <div class="equipe-card">
+            <img src="https://i.pinimg.com/736x/22/5a/ac/225aacc16c95e9fd86b30c68d3e2a3ad.jpg" alt="Foto do professor">
+            <h2>Beatriz Alves</h2>
+            <p>Aluna</p>
+        </div>
+
+        <div class="equipe-card">
+            <img src="https://i.pinimg.com/736x/0d/81/29/0d8129117fc06f0c440d64758b7d7655.jpg" alt="Foto do professor">
+            <h2>Paulo Henrique</h2>
+            <p>Pesquisador</p>
+        </div>
+
+    </div>
+
+</section>
 
         <section id="perguntas" class="perguntas">
 
@@ -322,7 +426,7 @@
 
                 <h3>Participe</h3>
 
-                <a href="#participantes">Voluntários</a>
+                <a href="#estudantes">Voluntários</a>
                 <a href="#contato">Parcerias</a>
                 <a href="#contato">Contato</a>
 

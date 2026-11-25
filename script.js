@@ -62,3 +62,19 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
 });
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    const botaoEstudante = document.getElementById("botao-estudante");
+    const botaoVoluntario = document.getElementById("botao-voluntario");
+    const tipoInteresse = document.getElementById("tipo-interesse");
+
+    botaoEstudante.addEventListener("click", function() {
+        tipoInteresse.value = "estudante";
+    });
+
+    botaoVoluntario.addEventListener("click", function() {
+        tipoInteresse.value = "voluntario";
+    });
+
+});
