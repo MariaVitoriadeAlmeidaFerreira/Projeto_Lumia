@@ -1005,8 +1005,8 @@ main section {
 /* LOGO DO CABEÇALHO */
 
 .logo {
-    width: 220px;
-    height: 75px;
+    width: 200px;
+    height: 70px;
     display: flex;
     align-items: center;
     justify-content: center;
