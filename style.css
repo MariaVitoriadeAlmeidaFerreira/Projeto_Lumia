@@ -472,7 +472,7 @@ body button {
     margin-bottom: 15px;
 }
 
-.inicio-simbolo::before {
+/*.inicio-simbolo::before {
     content: "";
 
     position: absolute;
@@ -489,7 +489,7 @@ body button {
     border-radius: 50%;
 
     transform: rotate(-25deg);
-}
+} */
 
 .inicio-simbolo span {
     font-size: 105px;
@@ -748,6 +748,11 @@ body button {
         margin-top: 40px;
     }
 
+    .inicio-simbolo,
+    .inicio-simbolo img {
+        max-width: 320px;
+    }
+
 }
 
 
@@ -997,11 +1002,6 @@ body button {
     background-color: #ffbd00;
 }
 
-/*scroll do cabeçalho para antes do conteúdo (isso tem q ser a última parte do código)*/
-main section {
-    scroll-margin-top: 120px;
-}
-
 /* LOGO DO CABEÇALHO */
 
 .logo {
@@ -1031,15 +1031,21 @@ main section {
 }
 
 .inicio-simbolo {
-    display: flex;
-    justify-content: center;
-    align-items: center;
     width: 100%;
+    max-width: 560px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .inicio-simbolo img {
-    width: 500px;
-    height: 500px;
-    object-fit: contain;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    display: block;
 }
 
+/*scroll do cabeçalho para antes do conteúdo (isso tem q ser a última parte do código)*/
+main section {
+    scroll-margin-top: 120px;
+}
