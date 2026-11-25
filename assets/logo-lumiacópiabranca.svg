@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 595.28 400.28">
+  <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #fbc73f;
+        stroke: #fdc840;
+      }
+
+      .st0, .st1, .st2, .st3, .st4 {
+        stroke-miterlimit: 11.34;
+      }
+
+      .st0, .st2, .st4 {
+        stroke-width: 2.44px;
+      }
+
+      .st1 {
+        fill: #fdc83f;
+        stroke: #fdc83f;
+      }
+
+      .st1, .st3 {
+        stroke-width: 2.32px;
+      }
+
+      .st5 {
+        fill: url(#Gradiente_sem_nome);
+      }
+
+      .st2 {
+        fill: #11c3e5;
+        stroke: #15c6e0;
+      }
+
+      .st6, .st7, .st8 {
+        isolation: isolate;
+      }
+
+      .st7 {
+        fill: #fff;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+
+      .st7, .st8 {
+        font-family: Comfortaa-Bold, Comfortaa;
+        font-size: 104.98px;
+        font-weight: 700;
+      }
+
+      .st3 {
+        fill: #12c3e2;
+        stroke: #10c5e5;
+      }
+
+      .st8 {
+        fill: #343d45;
+      }
+
+      .st4 {
+        fill: #a672e3;
+        stroke: #a571ec;
+      }
+    </style>
+    <linearGradient id="Gradiente_sem_nome" data-name="Gradiente sem nome" x1="206.47" y1="-50.78" x2="561.55" y2="-50.78" gradientTransform="translate(0 205.67) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a672e3"/>
+      <stop offset=".51" stop-color="#fbc73f"/>
+      <stop offset="1" stop-color="#11c3e5"/>
+    </linearGradient>
+  </defs>
+  <path id="path1" class="st4" d="M68.24,193.68c0-2.63,15.88-2.39,21.47-8.74,6.89-7.82,6.23-22.09,8.81-22.09s1.15,13.59,9.12,21.91c7.77,8.11,20.71,5.68,20.75,8.64.05,2.94-12.77,1.1-19.98,8.58-8.18,8.48-7.75,22.88-9.54,22.85-3.02-.02-2.86-14.84-9.23-21.32-8.51-8.64-21.39-7.16-21.41-9.82h.01Z" sodipodi:nodetypes="sssszssss"/>
+  <path id="path2" class="st4" d="M36.37,189.09c.62-27.69,27.47-68.31,79.99-55.48,0,0,6.46,2.2,8.76-2.29,3.68-7.19-2.38-10.1-3.11-10.3-56.48-16.39-98.35,26.96-99.16,69.06,0,0,.7,6.18,7.18,6.07,6.07-.11,6.36-7.05,6.36-7.05h-.02Z" sodipodi:nodetypes="ccsscsc"/>
+  <path id="path2-5" class="st2" d="M160.23,181.68c3.81,24.77-.39,56.45-43.9,72.14,0,0-8.11,1.19-6.89,7.09,1.36,6.64,7.59,5.55,8.33,5.37,50.41-11.91,63.13-57.91,53.84-92.34,0,0-3.51-5.9-9.18-2.78-5.32,2.93-2.21,10.5-2.21,10.5h0v.02h.01Z" sodipodi:nodetypes="ccsscsc"/>
+  <path id="path2-5-1" class="st0" d="M42.46,223.12c9.45,15.47,17.57,24.25,36.86,30.73,0,0,8.62,1.29,7.66,7.25-1.1,6.85-8.36,5.41-9.1,5.22-20.45-5-35.46-18.17-46.93-36.25,0,0-5.03-9.94,1.75-13.09,6.53-3.02,9.75,6.13,9.75,6.13h.01Z" sodipodi:nodetypes="ccsscsc"/>
+  <circle id="path3" class="st1" cx="148.28" cy="145.22" r="7.24"/>
+  <circle id="path3-1" class="st3" cx="98.31" cy="290.88" r="7.24"/>
+  <g class="st6">
+    <text class="st8" transform="translate(196.68 236.09)"><tspan x="0" y="0">LUMIA</tspan></text>
+  </g>
+  <text class="st7" transform="translate(196.68 236.09)"><tspan x="0" y="0">LUMIA</tspan></text>
+  <rect id="Detalhe" class="st5" x="206.47" y="254.83" width="355.08" height="3.23" rx="1.61" ry="1.61"/>
+</svg>
