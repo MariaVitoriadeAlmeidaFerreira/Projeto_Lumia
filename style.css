@@ -1021,3 +1021,17 @@ main section {
     height: auto;
     object-fit: contain;
 }
+
+.inicio-simbolo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+.inicio-simbolo img {
+    width: 230px;
+    height: 230px;
+    object-fit: contain;
+}
