@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="svg1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" viewBox="0 0 595.28 595.28">
+  <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #fbc73f;
+        stroke: #fdc840;
+      }
+
+      .st0, .st1, .st2, .st3, .st4 {
+        stroke-miterlimit: 11.34;
+      }
+
+      .st0, .st2, .st3 {
+        stroke-width: 2.44px;
+      }
+
+      .st1 {
+        fill: #fdc83f;
+        stroke: #fdc83f;
+      }
+
+      .st1, .st4 {
+        stroke-width: 2.32px;
+      }
+
+      .st2 {
+        fill: #a672e3;
+        stroke: #a571ec;
+      }
+
+      .st3 {
+        fill: #11c3e5;
+        stroke: #15c6e0;
+      }
+
+      .st4 {
+        fill: #12c3e2;
+        stroke: #10c5e5;
+      }
+    </style>
+  </defs>
+  <path id="path1" class="st2" d="M243.79,272.27c0-4.66,28.13-4.24,38.02-15.47,12.2-13.85,11.04-39.14,15.61-39.15,4.72-.01,2.02,24.07,16.16,38.81,13.76,14.36,36.68,10.08,36.76,15.3.08,5.22-22.63,1.94-35.39,15.19-14.49,15.04-13.73,40.53-16.9,40.5-5.34-.05-5.06-26.3-16.34-37.76-15.07-15.31-37.91-12.68-37.91-17.41h0Z" sodipodi:nodetypes="sssszssss"/>
+  <path id="path2" class="st2" d="M187.34,264.51c1.09-49.06,48.68-121.01,141.71-98.29,0,0,11.44,3.9,15.51-4.05,6.52-12.74-4.22-17.89-5.52-18.26-100.07-29.02-174.25,47.76-175.68,122.34,0,0,1.24,10.95,12.71,10.74,10.76-.19,11.26-12.48,11.26-12.48h0Z" sodipodi:nodetypes="ccsscsc"/>
+  <path id="path2-5" class="st3" d="M406.76,251.37c6.75,43.89-.69,100-77.77,127.82,0,0-14.36,2.11-12.21,12.57,2.43,11.76,13.45,9.83,14.76,9.52,89.32-21.1,111.84-102.59,95.39-163.6,0,0-6.22-10.44-16.26-4.91-9.42,5.2-3.92,18.6-3.92,18.6h0Z" sodipodi:nodetypes="ccsscsc"/>
+  <path id="path2-5-1" class="st0" d="M198.12,324.79c16.75,27.4,31.12,42.98,65.31,54.44,0,0,15.26,2.29,13.57,12.84-1.94,12.15-14.81,9.57-16.12,9.25-36.23-8.85-62.83-32.2-83.14-64.22,0,0-8.92-17.62,3.1-23.18,11.56-5.35,17.28,10.87,17.28,10.87h0Z" sodipodi:nodetypes="ccsscsc"/>
+  <circle id="path3" class="st1" cx="385.61" cy="186.78" r="12.82"/>
+  <circle id="path3-1" class="st4" cx="297.07" cy="444.84" r="12.82"/>
+</svg>
