@@ -1002,12 +1002,17 @@ main section {
     scroll-margin-top: 120px;
 }
 
-/* LOGO DO LUMIA */
+/* LOGO DO CABEÇALHO */
 
-.logo img {
-    width: 100px;
-    height: auto;
-    display: block;
+.logo {
+    width: 220px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 25px;
+    margin-right: 35px;
+    border-right: 2px solid #d8b5f5;
 }
 
 .rodape-identidade img {
