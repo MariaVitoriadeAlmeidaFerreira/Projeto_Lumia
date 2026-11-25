@@ -1012,9 +1012,10 @@ body button {
 }
 
 .rodape-identidade img {
-    width: 70px;
+    width: 150px;
     height: auto;
     object-fit: contain;
+    display: block;
 }
 
 /* LOGO NA PÁGINA INICIAL */
