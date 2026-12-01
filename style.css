@@ -906,6 +906,16 @@ body button {
     opacity: 0.85;
 }
 
+@media (max-width: 600px) {
+    .contato-container {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        max-width: 1200px;
+        margin: auto;
+    }
+}
+
 /* ========================================
    RODAPÉ
 ======================================== */
@@ -1308,4 +1318,143 @@ main section {
         font-size: 50px;
     }
 
+}
+
+
+/* ========================================
+   PARCEIROS
+======================================== */
+
+.parceiros {
+    padding: 80px 10%;
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+
+.parceiros-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* INTRODUÇÃO */
+
+.parceiros-introducao {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.parceiros-subtitulo {
+    color: #7543e8;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.parceiros-introducao h1 {
+    color: #17152f;
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 15px;
+}
+
+.parceiros-introducao > p:last-child {
+    color: #526071;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* ORGANIZAÇÃO DOS CARTÕES */
+
+.parceiros-conteudo {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* CARTÕES */
+
+.parceiros-card {
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    background-color: #f5f1fc;
+    border: 1px solid #e5e5e5;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.parceiros-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(56, 42, 112, 0.10);
+}
+
+/* IMAGENS */
+
+.parceiros-card img {
+    width: 100%;
+    height: 280px;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* INFORMAÇÕES DOS CARTÕES */
+
+.parceiros-card-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 25px;
+}
+
+.parceiros-card-info h2 {
+    color: #6038a8;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.parceiros-card-info p {
+    color: #625d6d;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .parceiros {
+        padding: 55px 5%;
+    }
+
+    .parceiros-introducao {
+        margin-bottom: 35px;
+    }
+
+    .parceiros-introducao h1 {
+        font-size: 30px;
+        letter-spacing: 0;
+    }
+
+    .parceiros-introducao > p:last-child {
+        font-size: 16px;
+    }
+
+    .parceiros-conteudo {
+        gap: 22px;
+    }
+
+    .parceiros-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .parceiros-card img {
+        height: 280px;
+    }
 }
