@@ -148,6 +148,25 @@ body button {
 
 /*Pagina projeto*/
 
+.grupo-projetos {
+    margin-top: 55px;
+}
+
+.titulo-grupo {
+    color: #16013d;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+/* PALAVRA-CHAVE ABAIXO DO TÍTULO */
+
+.projeto-categoria {
+    color: #8b61c2;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
 
 .projetos {
     padding: 80px 10%;

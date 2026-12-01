@@ -23,29 +23,45 @@ document.addEventListener("DOMContentLoaded", function() {
 
 document.addEventListener("DOMContentLoaded", function() {
 
-    const projetos = document.getElementById("lista-projetos");
-    const avancar = document.getElementById("avancar");
-    const voltar = document.getElementById("voltar");
+    function configurarCarrossel(listaId, voltarId, avancarId) {
 
-    // Verifica se encontrou os elementos
-    if (!projetos || !avancar || !voltar) {
-        console.log("Erro: não encontrei algum elemento do carrossel.");
-        return;
+        const lista = document.getElementById(listaId);
+        const voltar = document.getElementById(voltarId);
+        const avancar = document.getElementById(avancarId);
+
+        if (!lista || !voltar || !avancar) {
+            console.log("Erro: não encontrei algum elemento do carrossel.");
+            return;
+        }
+
+        avancar.addEventListener("click", function() {
+            lista.scrollBy({
+                left: 305,
+                behavior: "smooth"
+            });
+        });
+
+        voltar.addEventListener("click", function() {
+            lista.scrollBy({
+                left: -305,
+                behavior: "smooth"
+            });
+        });
     }
 
-    avancar.addEventListener("click", function() {
-        projetos.scrollBy({
-            left: 305,
-            behavior: "smooth"
-        });
-    });
+    // Carrossel de sistemas
+    configurarCarrossel(
+        "lista-sistemas",
+        "voltar-sistemas",
+        "avancar-sistemas"
+    );
 
-    voltar.addEventListener("click", function() {
-        projetos.scrollBy({
-            left: -305,
-            behavior: "smooth"
-        });
-    });
+    // Carrossel de outros projetos
+    configurarCarrossel(
+        "lista-outros-projetos",
+        "voltar-projetos",
+        "avancar-projetos"
+    );
 
 });
 
