@@ -2,23 +2,55 @@ document.addEventListener("DOMContentLoaded", function() {
 
     const secoes = document.querySelectorAll("main section");
     const links = document.querySelectorAll(".menu a");
+    let travado = null;
 
-    window.addEventListener("scroll", function() {
-
-        let secaoAtual = "";
-        secoes.forEach(function(secao) {
-            const topo = secao.offsetTop;
-            if (window.scrollY >= topo - 150) {
-                secaoAtual = secao.getAttribute("id");
-            }
-        });
+    function marcar(id) {
         links.forEach(function(link) {
             link.classList.remove("ativo");
-            if (link.getAttribute("href") === "#" + secaoAtual) {
+            if (link.getAttribute("href") === "#" + id) {
                 link.classList.add("ativo");
             }
         });
+    }
+
+    function atualizar() {
+
+        if (travado) {
+            marcar(travado);
+            return;
+        }
+
+        let atual = "";
+
+        secoes.forEach(function(secao) {
+            if (secao.getBoundingClientRect().top <= 150) {
+                atual = secao.id;
+            }
+        });
+
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 5) {
+            atual = secoes[secoes.length - 1].id;
+        }
+
+        marcar(atual);
+    }
+
+    ["wheel", "touchmove", "keydown"].forEach(function(evento) {
+        window.addEventListener(evento, function() {
+            travado = null;
+        }, { passive: true });
     });
+
+    window.addEventListener("scroll", atualizar);
+
+    links.forEach(function(link) {
+        link.addEventListener("click", function() {
+            travado = link.getAttribute("href").slice(1);
+            marcar(travado);
+        });
+    });
+
+    atualizar();
 });
 
 document.addEventListener("DOMContentLoaded", function() {
