@@ -94,3 +94,37 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
 });
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    const botaoAumentar = document.getElementById("aumentar-fonte");
+    const botaoDiminuir = document.getElementById("diminuir-fonte");
+
+    let nivel = 1;
+
+    // Recupera o tamanho escolhido da última visita
+    try {
+        const salvo = parseFloat(localStorage.getItem("lumia-zoom"));
+        if (!isNaN(salvo)) nivel = salvo;
+    } catch (erro) {}
+
+    function aplicar() {
+        document.documentElement.style.zoom = nivel;
+        try {
+            localStorage.setItem("lumia-zoom", nivel);
+        } catch (erro) {}
+    }
+
+    botaoAumentar.addEventListener("click", function() {
+        nivel = Math.min(nivel + 0.1, 1.5);
+        aplicar();
+    });
+
+    botaoDiminuir.addEventListener("click", function() {
+        nivel = Math.max(nivel - 0.1, 0.8);
+        aplicar();
+    });
+
+    aplicar();
+});
+
