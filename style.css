@@ -789,7 +789,7 @@ body button {
 
 .contato-container {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-between; /* horizontal */
     align-items: flex-start;
     gap: 60px;
     max-width: 1400px;
@@ -902,11 +902,12 @@ body button {
 
 /* EFEITO AO PASSAR O MOUSE */
 
+/*Pseudoclasse*/
 .contato-formulario button:hover {
     opacity: 0.85;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 600px) {  /*Media query para que a seção contato seja responsiva. Se tiver até 600px de largura, execute isso:*/
     .contato-container {
         display: flex;
         align-items: center;

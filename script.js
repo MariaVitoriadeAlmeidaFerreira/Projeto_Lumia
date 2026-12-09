@@ -81,12 +81,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
 document.addEventListener("DOMContentLoaded", function() {
 
-    const botaoEstudante = document.getElementById("botao-estudante");
+    const botaoEmpresa = document.getElementById("botao-empresa");
     const botaoVoluntario = document.getElementById("botao-voluntario");
     const tipoInteresse = document.getElementById("tipo-interesse");
 
-    botaoEstudante.addEventListener("click", function() {
-        tipoInteresse.value = "estudante";
+    botaoEmpresa.addEventListener("click", function() {
+        tipoInteresse.value = "empresa";
     });
 
     botaoVoluntario.addEventListener("click", function() {
