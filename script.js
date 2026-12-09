@@ -147,3 +147,45 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
 });
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    const secoes = document.querySelectorAll("main section");
+    const links = document.querySelectorAll(".menu a");
+
+    function marcar(id) {
+        links.forEach(function(link) {
+            link.classList.remove("ativo");
+            if (link.getAttribute("href") === "#" + id) {
+                link.classList.add("ativo");
+            }
+        });
+    }
+
+    function atualizar() {
+        let atual = "";
+
+        secoes.forEach(function(secao) {
+            if (secao.getBoundingClientRect().top <= 150) {
+                atual = secao.id;
+            }
+        });
+
+        // chegou no fim da página: marca a última seção (Contato)
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 5) {
+            atual = secoes[secoes.length - 1].id;
+        }
+
+        marcar(atual);
+    }
+
+    window.addEventListener("scroll", atualizar);
+    atualizar();
+
+    // ao clicar no menu, já fica roxo na hora
+    links.forEach(function(link) {
+        link.addEventListener("click", function() {
+            marcar(link.getAttribute("href").slice(1));
+        });
+    });
+});
