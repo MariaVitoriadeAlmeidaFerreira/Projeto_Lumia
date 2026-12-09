@@ -129,3 +129,21 @@ document.addEventListener("DOMContentLoaded", function() {
     aplicar();
 });
 
+document.addEventListener("DOMContentLoaded", function() {
+
+    const botoes = document.querySelectorAll(".estudantes-opcoes button");
+
+    botoes.forEach(function(botao) {
+        botao.addEventListener("click", function() {
+
+            botoes.forEach(function(outro) {
+                outro.classList.remove("selecionado");
+                outro.setAttribute("aria-pressed", "false");
+            });
+
+            botao.classList.add("selecionado");
+            botao.setAttribute("aria-pressed", "true");
+        });
+    });
+
+});
