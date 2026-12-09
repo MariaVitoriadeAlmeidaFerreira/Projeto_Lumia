@@ -1458,38 +1458,4 @@ main section {
     .parceiros-card img {
         height: 280px;
     }
-    
 }
-
-.barra-fonte {
-    position: fixed;
-    left: 15px;
-    bottom: 15px;
-    z-index: 1500;
-    display: flex;
-    gap: 8px;
-}
-
-.barra-fonte button {
-    width: 44px;
-    height: 44px;
-    border: 2px solid #6038a8;
-    border-radius: 50%;
-    background-color: white;
-    color: #6038a8;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.barra-fonte button:hover {
-    background-color: #6038a8;
-    color: white;
-}
-
-.barra-fonte button:focus-visible {
-    outline: 3px solid #16013d;
-    outline-offset: 3px;
-}
-
